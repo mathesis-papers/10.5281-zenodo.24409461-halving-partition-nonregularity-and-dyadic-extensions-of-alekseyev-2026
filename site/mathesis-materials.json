@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "alekseyev-halving-partitions-nonregularity",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/alekseyev-halving-partitions-nonregularity",
-  "site_url": "https://papers.trureturing.org/alekseyev-halving-partitions-nonregularity/",
   "doi": "10.5281/zenodo.24409462",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/alekseyev-halving-partitions-nonregularity",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/alekseyev-halving-partitions-nonregularity/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "alekseyev-halving-partitions-nonregularity"
 }
